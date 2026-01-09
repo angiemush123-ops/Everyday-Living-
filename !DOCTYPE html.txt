@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Everyday Living | A Lifestyle Space</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            color: #333;
+            background-color: #fafafa;
+        }
+        header {
+            background: #2f3e46;
+            color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.6em;
+            font-weight: normal;
+        }
+        header p {
+            margin-top: 15px;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        nav {
+            background: #354f52;
+            padding: 12px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95em;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 50px 20px;
+            background: #ffffff;
+        }
+        section {
+            margin-bottom: 50px;
+        }
+        section h2 {
+            border-bottom: 2px solid #cad2c5;
+            padding-bottom: 12px;
+            color: #2f3e46;
+            font-weight: normal;
+        }
+        footer {
+            background: #2f3e46;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Everyday Living</h1>
+    <p>Simple moments, intentional choices, and balanced living</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#wellbeing">Wellbeing</a>
+    <a href="#life">Life</a>
+    <a href="#contact">Connect</a>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <h2>About This Space</h2>
+        <p>
+            This website is a personal lifestyle space dedicated to intentional living, reflection, and everyday inspiration. It explores the small choices that shape how we live, rest, connect, and grow.
+        </p>
+    </section>
+
+    <section id="wellbeing">
+        <h2>Wellbeing</h2>
+        <p>
+            Wellbeing is about balance rather than perfection. Here, the focus is on rest, mental clarity, healthy routines, and creating space for calm in a busy world.
+        </p>
+    </section>
+
+    <section id="life">
+        <h2>Everyday Life</h2>
+        <p>
+            From daily habits to meaningful moments, this section reflects on lifestyle choices, personal growth, relationships, and living with intention.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Connect</h2>
+        <p>
+            This space is open for reflection and shared inspiration. More features and updates will be added over time.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Everyday Living. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
